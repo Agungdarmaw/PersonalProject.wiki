@@ -21,3 +21,7 @@ Minggu Kelima:
 Minggu Keenam-Ketujuh:
 
 * Penyelesaian app dan uji coba.
+
+### Low Fidelity Prototype
+
+![(LFP)](https://github.com/Agungdarmaw/PersonalProject/issues/1#issue-906797500)
